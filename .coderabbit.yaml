@@ -8,3 +8,6 @@ reviews:
     ignore_usernames:
       []
     request_changes_workflow: true
+  tools:
+    markdownlint:
+      enabled: false
