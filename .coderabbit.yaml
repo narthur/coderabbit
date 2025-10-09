@@ -5,5 +5,5 @@ reviews:
   profile: assertive
   auto_review:
     enabled: true
-  ignore_usernames:
-    []
+    ignore_usernames:
+      []
