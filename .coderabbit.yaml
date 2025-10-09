@@ -3,3 +3,5 @@ reviews:
   sequence_diagrams: false
   review_status: false
   profile: assertive
+  auto_review:
+    enabled: true
