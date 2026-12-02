@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
 # https://docs.coderabbit.ai/guides/configure-coderabbit
 reviews:
   sequence_diagrams: false
@@ -7,7 +8,6 @@ reviews:
     enabled: true
     ignore_usernames:
       []
-    request_changes_workflow: true
   tools:
     markdownlint:
       enabled: false
